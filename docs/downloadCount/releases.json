@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 20712228,
         "digest": "sha256:fb51f1816344249a58d8dd94ca4ca9ce8955dce6d924f1b75f387497dc83767d",
-        "download_count": 91,
+        "download_count": 92,
         "created_at": "2026-06-07T15:30:29Z",
         "updated_at": "2026-06-07T15:30:33Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.4/Linux_x86-64_FFBoxService%2BwebUI_5.4.zip"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 124190185,
         "digest": "sha256:0acfa7f15ca897f911bd3e3ff64914e92edb25d0988cee59075b281aa8d6a490",
-        "download_count": 59,
+        "download_count": 60,
         "created_at": "2026-06-07T15:30:58Z",
         "updated_at": "2026-06-07T15:31:25Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.4/Linux_x86-64_FFBox_5.4.AppImage"
@@ -284,7 +284,7 @@
         "state": "uploaded",
         "size": 92677668,
         "digest": "sha256:96e42a8ef8f23748ef182266bc10c9b911999aad7b4a050915ab8497731e5b85",
-        "download_count": 2230,
+        "download_count": 2238,
         "created_at": "2026-06-07T15:31:25Z",
         "updated_at": "2026-06-07T15:31:42Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.4/Windows_x86-64_FFBox_5.4.exe"
@@ -591,7 +591,7 @@
         "state": "uploaded",
         "size": 92670600,
         "digest": "sha256:d1f5533505ca034e8f9dea95623e6027dde6989dd118c93f5c5feda2f29d371a",
-        "download_count": 564,
+        "download_count": 565,
         "created_at": "2026-04-30T20:15:40Z",
         "updated_at": "2026-04-30T20:16:09Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.3/Windows_x86-64_FFBox_5.3.exe"
@@ -886,7 +886,7 @@
         "state": "uploaded",
         "size": 92653550,
         "digest": "sha256:628f4c28e1153ffb5100f6bb1ae6372f8b76347a6bee33f35ded445d8203bd99",
-        "download_count": 1802,
+        "download_count": 1803,
         "created_at": "2025-12-31T19:57:08Z",
         "updated_at": "2025-12-31T19:57:21Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.2/Windows_x86-64_FFBox_5.2.exe"
@@ -1181,7 +1181,7 @@
         "state": "uploaded",
         "size": 92699259,
         "digest": "sha256:768f714ca96eb82ef60347f08c49a2d886fc5199e4d95e924a524b59bcf1a70b",
-        "download_count": 1080,
+        "download_count": 1081,
         "created_at": "2025-11-19T14:32:01Z",
         "updated_at": "2025-11-19T14:32:25Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.1/Windows_x86-64_FFBox_5.1.exe"
@@ -1440,7 +1440,7 @@
         "state": "uploaded",
         "size": 44052860,
         "digest": "sha256:92f2b911d9924d214ec08be976f2c38382d2b68121e0823f0aae6e7bb9866f98",
-        "download_count": 342,
+        "download_count": 343,
         "created_at": "2025-09-01T12:11:55Z",
         "updated_at": "2025-09-01T12:12:02Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.0/Windows_x86-64_FFBoxService_5.0.exe"
@@ -1476,7 +1476,7 @@
         "state": "uploaded",
         "size": 88230868,
         "digest": "sha256:9cf08c3fd0a8c9d1c91c5b16f2c7f84cd146de99ffc1ed8f9af55836d7145b3b",
-        "download_count": 2048,
+        "download_count": 2049,
         "created_at": "2025-09-01T12:11:41Z",
         "updated_at": "2025-09-01T12:11:55Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v5.0/Windows_x86-64_FFBox_5.0.exe"
@@ -1783,7 +1783,7 @@
         "state": "uploaded",
         "size": 86881961,
         "digest": "sha256:5c93dc174417523b3bf0842f457201ba4695da15924fc169ee82ce077ce3b984",
-        "download_count": 3085,
+        "download_count": 3087,
         "created_at": "2025-06-06T23:31:18Z",
         "updated_at": "2025-06-06T23:31:31Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.5/Windows_x86-64_FFBox_4.5.exe"
@@ -2090,7 +2090,7 @@
         "state": "uploaded",
         "size": 86155892,
         "digest": null,
-        "download_count": 3946,
+        "download_count": 3947,
         "created_at": "2025-05-01T15:51:48Z",
         "updated_at": "2025-05-01T15:52:03Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.4/Windows_x86-64_FFBox_4.4.exe"
@@ -2361,7 +2361,7 @@
         "state": "uploaded",
         "size": 41189841,
         "digest": null,
-        "download_count": 627,
+        "download_count": 628,
         "created_at": "2025-01-01T05:32:47Z",
         "updated_at": "2025-01-01T05:33:00Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.3/Windows_x86-64_FFBoxService_4.3.exe"
@@ -2397,7 +2397,7 @@
         "state": "uploaded",
         "size": 86687631,
         "digest": null,
-        "download_count": 5691,
+        "download_count": 5692,
         "created_at": "2025-01-01T05:32:31Z",
         "updated_at": "2025-01-01T05:32:47Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.3/Windows_x86-64_FFBox_4.3.exe"
@@ -2656,7 +2656,7 @@
         "state": "uploaded",
         "size": 38908308,
         "digest": null,
-        "download_count": 440,
+        "download_count": 441,
         "created_at": "2024-09-01T00:33:13Z",
         "updated_at": "2024-09-01T00:33:18Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.2/Windows_x86-64_FFBoxService_4.2.exe"
@@ -2692,7 +2692,7 @@
         "state": "uploaded",
         "size": 85650202,
         "digest": null,
-        "download_count": 1585,
+        "download_count": 1586,
         "created_at": "2024-09-01T00:33:00Z",
         "updated_at": "2024-09-01T00:33:13Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.2/Windows_x86-64_FFBox_4.2.exe"
@@ -2951,7 +2951,7 @@
         "state": "uploaded",
         "size": 38908756,
         "digest": null,
-        "download_count": 422,
+        "download_count": 423,
         "created_at": "2024-06-22T22:28:01Z",
         "updated_at": "2024-06-22T22:28:07Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.1/Windows_x86-64_FFBoxService_4.1.exe"
@@ -3066,7 +3066,7 @@
         "state": "uploaded",
         "size": 46681946,
         "digest": null,
-        "download_count": 43,
+        "download_count": 44,
         "created_at": "2024-03-31T23:40:27Z",
         "updated_at": "2024-03-31T23:40:34Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.0/Linux_x86-64_FFBoxService_4.0"
@@ -3102,7 +3102,7 @@
         "state": "uploaded",
         "size": 117693201,
         "digest": null,
-        "download_count": 52,
+        "download_count": 54,
         "created_at": "2024-03-31T23:39:58Z",
         "updated_at": "2024-03-31T23:40:16Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.0/Linux_x86-64_FFBox_4.0.AppImage"
@@ -3282,7 +3282,7 @@
         "state": "uploaded",
         "size": 38902115,
         "digest": null,
-        "download_count": 369,
+        "download_count": 370,
         "created_at": "2024-03-31T23:41:26Z",
         "updated_at": "2024-03-31T23:41:31Z",
         "browser_download_url": "https://github.com/ttqftech/FFBox/releases/download/v4.0/Windows_x86-64_FFBoxService_4.0.exe"
